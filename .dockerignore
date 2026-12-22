@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.zip
+*.csv
+*apiKey*
+test_local.py
+GEMINI_SKILL_PROMPT.md
+README.md
+密钥与部署记录.md
+supabase_schema.sql
+deploy-cloudshell.sh

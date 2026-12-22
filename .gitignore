@@ -1,0 +1,24 @@
+# Local environment & personal secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+*密钥*
+*secret*
+*credentials*
+*apiKey*
+*apikey*
+*.csv
+
+# Python virtualenvs & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Archives & OS artifacts
+*.zip
+*.tar.gz
+.DS_Store
+Thumbs.db
